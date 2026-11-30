@@ -212,7 +212,7 @@ CREATE TABLE PRUEBA (
     Contrasenha BLOB
 );
 SELECT * FROM PRUEBA;
-INSERT INTO PRUEBA (Contrasenha) values (aes_encrypt('12345','<clave-aes>'));
+INSERT INTO PRUEBA (Contrasenha) values (aes_encrypt('12345','xxxx'));
 SELECT cast(aes_decrypt(Contrasenha,'tesis2') as CHAR) FROM PRUEBA;
 /*************************************************/
 
@@ -226,10 +226,10 @@ INSERT INTO LlavesSTRIPE (ClaveStripePublica, ClaveStripeSecreto)
 VALUES ('pk_test_<tu-clave-publica>',
 'sk_test_<tu-clave-secreta>');
 
-INSERT INTO CorreoEmisor(Correo, Contrasenha) VALUES ('<correo-smtp>','<app-password>');
+INSERT INTO CorreoEmisor(Correo, Contrasenha) VALUES ('<correo-smtp>','xxxx');
 
 INSERT INTO Usuario (Correo, contrasenha, Token, Nombre, Apellido, DNI, Telefono, Direccion, EsAdministrador, EsComprador, EsVendedor) 
-VALUES ('admin@example.com', '<contraseña>', 'token123', 'Admin', 'Demo', 00000000, 900000000, 'Calle 123', 1, 0, 0);
+VALUES ('admin@example.com', 'xxxx', 'token123', 'Admin', 'Demo', 00000000, 900000000, 'Calle 123', 1, 0, 0);
 
 SELECT * FROM Usuario;
 SELECT * FROM Blockchain;
